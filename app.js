@@ -10,12 +10,12 @@ const COURSE_CATALOG = [
 
 const seedData = {
   students: [
-    { id: "s-101", name: "Aarav Sharma", email: "aarav.sharma@sic.edu", courseId: "bsc-cs", year: 2, feeAmount: 48000, feeStatus: "paid", status: "Active" },
-    { id: "s-102", name: "Mira Patel", email: "mira.patel@sic.edu", courseId: "bcom", year: 1, feeAmount: 42000, feeStatus: "unpaid", status: "Active" },
-    { id: "s-103", name: "Devika Nair", email: "devika.nair@sic.edu", courseId: "ba-eng", year: 3, feeAmount: 36000, feeStatus: "paid", status: "Active" },
-    { id: "s-104", name: "Kabir Rao", email: "kabir.rao@sic.edu", courseId: "bsc-cs", year: 1, feeAmount: 48000, feeStatus: "unpaid", status: "Active" },
-    { id: "s-105", name: "Ananya Iyer", email: "ananya.iyer@sic.edu", courseId: "bba", year: 2, feeAmount: 45000, feeStatus: "paid", status: "Active" },
-    { id: "s-106", name: "Rohan Mehta", email: "rohan.mehta@sic.edu", courseId: "bcom", year: 2, feeAmount: 42000, feeStatus: "unpaid", status: "Active" }
+    { id: "s-101", name: "Ram Mohammed", email: "ram.mohammed@sic.edu", courseId: "bsc-cs", year: 2, feeAmount: 48000, feeStatus: "paid", status: "Active" },
+    { id: "s-102", name: "Tara Byte", email: "tara.byte@sic.edu", courseId: "bcom", year: 1, feeAmount: 42000, feeStatus: "unpaid", status: "Active" },
+    { id: "s-103", name: "Paige Turner", email: "paige.turner@sic.edu", courseId: "ba-eng", year: 3, feeAmount: 36000, feeStatus: "paid", status: "Active" },
+    { id: "s-104", name: "Neil Down", email: "neil.down@sic.edu", courseId: "bsc-cs", year: 1, feeAmount: 48000, feeStatus: "unpaid", status: "Active" },
+    { id: "s-105", name: "Justin Case", email: "justin.case@sic.edu", courseId: "bba", year: 2, feeAmount: 45000, feeStatus: "paid", status: "Active" },
+    { id: "s-106", name: "Chai Latte", email: "chai.latte@sic.edu", courseId: "bcom", year: 2, feeAmount: 42000, feeStatus: "unpaid", status: "Active" }
   ],
   attendance: []
 };

@@ -1,15 +1,15 @@
 :root {
-  color-scheme: light;
-  --ink: #182230;
-  --muted: #788493;
-  --line: #e8edf2;
-  --surface: #fff;
-  --canvas: #f5f7fb;
-  --blue: #3867e8;
-  --blue-dark: #2854cc;
-  --green: #17865b;
-  --amber: #a96a08;
-  --red: #c13e48;
+  color-scheme: dark;
+  --ink: #edf2fb;
+  --muted: #98a6bb;
+  --line: #283449;
+  --surface: #151e2d;
+  --canvas: #0c1320;
+  --blue: #82a2ff;
+  --blue-dark: #6b8bf0;
+  --green: #63d6a0;
+  --amber: #f4bf62;
+  --red: #ff858b;
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -190,3 +190,40 @@ tbody tr:hover { background: #fcfdff; }
   .toolbar { align-items: stretch; flex-direction: column; }
   .search-box { width: 100%; }
 }
+
+.brand-mark { background: #202d49; }
+.nav-label, .eyebrow { color: #7889a3; }
+.nav-link { color: #a0aec2; }
+.nav-link > span { color: #8392a8; }
+.nav-link:hover { background: #1b2739; }
+.nav-link.is-active { background: #202f50; }
+.status-dot { box-shadow: 0 0 0 4px #18372f; }
+.topbar { background: rgba(15, 23, 36, .92); }
+.breadcrumb { color: #8492a8; }
+.breadcrumb strong { color: #d7dfed; }
+.today-label { color: #9aa8bc; }
+.avatar, .metric-icon, .activity-mark, .student-avatar { background: #202d49; color: #a9bdff; }
+.button-secondary { border-color: var(--line); background: #192437; color: #c0cbda; }
+.button-secondary:hover { background: #202d42; }
+.metric-card, .panel, .course-card { box-shadow: 0 6px 24px rgba(0, 0, 0, .12); }
+.activity-list li { border-bottom-color: #263247; }
+.quick-item { background: #1a2537; }
+.quick-value { color: #c0cbda; }
+.search-box input, .attendance-date, .select-status, .student-dialog input, .student-dialog select { border-color: #334159; background: #111a29; color: var(--ink); }
+.search-box input::placeholder { color: #77869d; }
+.search-box input:focus, .student-dialog input:focus, .student-dialog select:focus, .attendance-date:focus { border-color: #718de5; outline-color: #29385b; }
+th { background: #111a29; color: #91a0b6; }
+td { border-top-color: #263247; color: #bdc8d8; }
+tbody tr:hover { background: #192437; }
+.student-name { color: var(--ink); }
+.student-email { color: #93a1b5; }
+.action-button:hover { background: #202d49; }
+.badge-paid, .badge-present { background: #18372f; color: #75deb0; }
+.badge-unpaid, .badge-absent { background: #40272e; color: #ff969b; }
+.badge-late { background: #403522; color: #f4c66e; }
+.course-code { background: #202d49; color: #a9bdff; }
+.student-dialog { background: var(--surface); color: var(--ink); }
+.student-dialog::backdrop { background: rgba(0, 0, 0, .68); }
+.icon-button { background: #253147; color: #c3cedd; }
+.student-dialog label { color: #bdc8d8; }
+.toast { background: #263650; }
